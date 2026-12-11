@@ -53,4 +53,4 @@
 - **Solution**: Used official `webfactory/ssh-agent` action
 
 ## Live URL
-http://13.218.202.188
+http://localhost:5173/
